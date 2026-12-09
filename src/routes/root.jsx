@@ -101,7 +101,7 @@ export default function Root() {
         {/* Book 2 - Isabelle Cornaro */}
        
   
-{/* 7 - 484 (normal + special edition) */}
+{/* 7 - 484 (normal + special edition), then Le Livre du The (normal + special edition) */}
 
 <div className="flex items-center border-b-[2px] gap-2">
   <Link to={`books/5`} className="flex items-center gap-2">
@@ -111,6 +111,13 @@ export default function Root() {
   <span className="text-xs">/</span>
   <Link to={`books/6`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[5].year}</h1>
+  </Link>
+  <Link to={`books/12`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[11].year}</h1>
+  </Link>
+  <span className="text-xs">/</span>
+  <Link to={`books/13`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[12].year}</h1>
   </Link>
 </div>
 
@@ -124,26 +131,18 @@ export default function Root() {
 </div>
 
 {/* 9 */}
-       
+
 <div className="flex items-center gap-2 border-b-[2px]">
   <img src={logo8} alt="" className="w-10 py-0.5" />
   <h1 className="text-xs"></h1>
 </div>
 
-{/* 10 - Le Livre du The (normal + special edition) */}
+{/* 10 */}
 
-<div className="flex items-center border-b-[2px] gap-2">
-  <Link to={`books/12`} className="flex items-center gap-2">
-    <img src={books[11].logo} className="w-10 h-9" />
-    <h1 className="text-xs">{books[11].year}</h1>
-  </Link>
-  <span className="text-xs">/</span>
-  <Link to={`books/13`} className="flex items-center gap-2">
-    <h1 className="text-xs">{books[12].year}</h1>
-  </Link>
+<div className="flex items-center gap-2 border-b-[2px]">
+  <img src={logo10} alt="" className="w-10 py-0.5" />
+  <h1 className="text-xs"></h1>
 </div>
-
-
 
 {/* 11 */}
 
@@ -171,6 +170,14 @@ export default function Root() {
     {/* Uncomment to add an image later: */}
     {/* <img src={books[2].logo} className="w-10 h-9" /> */}
     <h1 className="text-xs">{books[2].year}</h1>
+  </Link>
+  {/* air light water cool (normal + special edition) */}
+  <Link to={`books/14`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[13].year}</h1>
+  </Link>
+  <span className="text-xs">/</span>
+  <Link to={`books/15`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[14].year}</h1>
   </Link>
 </div>
 
