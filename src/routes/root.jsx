@@ -101,16 +101,16 @@ export default function Root() {
         {/* Book 2 - Isabelle Cornaro */}
        
   
-{/* 7 - 484 (normal + special edition) */}
+{/* 7 - Le Livre du The (normal + special edition) */}
 
 <div className="flex items-center border-b-[2px] gap-2">
-  <Link to={`books/5`} className="flex items-center gap-2">
+  <Link to={`books/12`} className="flex items-center gap-2">
     <img src={books[4].logo} className="w-10 h-9" />
-    <h1 className="text-xs">{books[4].year}</h1>
+    <h1 className="text-xs">{books[11].year}</h1>
   </Link>
   <span className="text-xs">/</span>
-  <Link to={`books/6`} className="flex items-center gap-2">
-    <h1 className="text-xs">{books[5].year}</h1>
+  <Link to={`books/13`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[12].year}</h1>
   </Link>
 </div>
 
@@ -123,29 +123,29 @@ export default function Root() {
   </Link>
 </div>
 
-{/* 9 - air light water cool (normal + special edition); keeps the slot's original Fiery_Color_016 logo (logo8) */}
+{/* 9 - Isabelle Cornaro (normal + special edition); keeps the slot's original Fiery_Color_016 logo (logo8) */}
 
 <div className="flex items-center gap-2 border-b-[2px]">
-  <Link to={`books/14`} className="flex items-center gap-2">
+  <Link to={`books/2`} className="flex items-center gap-2">
     <img src={logo8} alt="" className="w-10 py-0.5" />
-    <h1 className="text-xs">{books[13].year}</h1>
+    <h1 className="text-xs">{books[1].year}</h1>
   </Link>
   <span className="text-xs">/</span>
-  <Link to={`books/15`} className="flex items-center gap-2">
-    <h1 className="text-xs">{books[14].year}</h1>
+  <Link to={`books/3`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[2].year}</h1>
   </Link>
 </div>
 
-{/* 10 - Le Livre du The (normal + special edition) */}
+{/* 10 - 484 (normal + special edition) */}
 
 <div className="flex items-center border-b-[2px] gap-2">
-  <Link to={`books/12`} className="flex items-center gap-2">
+  <Link to={`books/5`} className="flex items-center gap-2">
     <img src={books[11].logo} className="w-10 h-9" />
-    <h1 className="text-xs">{books[11].year}</h1>
+    <h1 className="text-xs">{books[4].year}</h1>
   </Link>
   <span className="text-xs">/</span>
-  <Link to={`books/13`} className="flex items-center gap-2">
-    <h1 className="text-xs">{books[12].year}</h1>
+  <Link to={`books/6`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[5].year}</h1>
   </Link>
 </div>
 
@@ -168,15 +168,13 @@ export default function Root() {
 {/* 13 */}
 
   <div className="flex items-center border-b-[2px] gap-2">
-  <Link to={`books/2`} className="flex items-center gap-2">
+  <Link to={`books/14`} className="flex items-center gap-2">
     <img src={books[1].logo} className="w-10 h-9" />
-    <h1 className="text-xs">{books[1].year}</h1>
+    <h1 className="text-xs">{books[13].year}</h1>
   </Link>
   <span className="text-xs">/</span>
-  <Link to={`books/3`} className="flex items-center gap-2">
-    {/* Uncomment to add an image later: */}
-    {/* <img src={books[2].logo} className="w-10 h-9" /> */}
-    <h1 className="text-xs">{books[2].year}</h1>
+  <Link to={`books/15`} className="flex items-center gap-2">
+    <h1 className="text-xs">{books[14].year}</h1>
   </Link>
 </div>
 
