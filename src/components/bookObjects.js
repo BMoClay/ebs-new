@@ -719,7 +719,7 @@ export const BOOKS = [
         bio: "John M. Armleder (*1948) is one of the most influential Swiss artists of his generation. His work is characterised by an exceptional openness, moving fluidly between painting, sculpture, installation, design, performance, and publishing. With the Ecart group, founded in 1969 together with Patrick Lucchini and Claude Rychner, he developed a practice that intertwined art and everyday life, understanding social exchange as an integral part of artistic production.",
         websiteUrl: "",
         website: "",
-        logo: logoA10,
+        logo: logoA11,
         images: [
           {
             id: 1,
@@ -748,7 +748,7 @@ export const BOOKS = [
         bio: "John M. Armleder (*1948) is one of the most influential Swiss artists of his generation. His work is characterised by an exceptional openness, moving fluidly between painting, sculpture, installation, design, performance, and publishing.",
         websiteUrl: "",
         website: "",
-        logo: logoA10,
+        logo: logoA11,
         images: [
           {
             id: 1,
@@ -777,7 +777,7 @@ export const BOOKS = [
         bio: "Bruno Jakob (born 1954) is a Swiss artist who has lived and worked in New York since 1983. His artistic practice explores the boundaries of painting through invisible and ephemeral materials such as water, air, light, energy and thought. Working across painting, drawing, installation and performance, Jakob challenges conventional notions of the image and artistic materiality, making the invisible perceptible and questioning what constitutes an artwork.",
         websiteUrl: "",
         website: "",
-        logo: logoA9,
+        logo: logo2,
         available: true,
       },
       {
@@ -797,7 +797,7 @@ export const BOOKS = [
         bio: "Bruno Jakob (born 1954) is a Swiss artist who has lived and worked in New York since 1983. His artistic practice explores the boundaries of painting through invisible and ephemeral materials such as water, air, light, energy and thought. Working across painting, drawing, installation and performance, Jakob challenges conventional notions of the image and artistic materiality, making the invisible perceptible and questioning what constitutes an artwork.",
         websiteUrl: "",
         website: "",
-        logo: logoA9,
+        logo: logo2,
         available: true,
       },
 ]
