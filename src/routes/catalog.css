@@ -1,0 +1,108 @@
+.catalog-overview {
+  padding: 4px 10px 6px;
+}
+
+.catalog-news {
+  display: flex;
+  justify-content: flex-end;
+  padding-inline-end: 8px;
+}
+
+.catalog-dog {
+  display: block;
+  width: auto;
+  max-width: min(100%, 620px);
+  max-height: min(28vh, 280px);
+  max-height: min(28svh, 280px);
+  object-fit: contain;
+  margin: 0 auto 6px;
+}
+
+.catalog-logos > div {
+  min-height: 28px;
+}
+
+.catalog-logos img {
+  width: 40px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.catalog-logos a {
+  min-height: 26px;
+}
+
+.logo-one-overview {
+  --logo-tile: 9rem;
+  padding: 0.75rem 1rem 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(72px, var(--logo-tile)) minmax(0, 420px);
+  align-items: start;
+  gap: clamp(0.25rem, 2vw, 1rem);
+}
+
+.logo-one-remaining {
+  grid-column: 1 / -1;
+}
+
+.logo-one-tile {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #f5f5f5;
+}
+
+.logo-one-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 72px), var(--logo-tile)));
+  gap: 0.5rem;
+}
+
+.logo-one-video {
+  display: block;
+  height: auto;
+  max-width: min(100%, 420px);
+  margin-top: 1rem;
+}
+
+@media (max-width: 420px) {
+  .logo-one-overview { --logo-tile: 6rem; }
+  .logo-one-details { padding-inline: 0.25rem; }
+}
+
+@media (max-height: 520px) {
+  .catalog-logos > div { min-height: 23px; }
+  .catalog-logos a { min-height: 21px; }
+  .catalog-logos img { height: 20px; }
+  .catalog-dog {
+    max-height: min(20vh, 130px);
+    max-height: min(20svh, 130px);
+  }
+}
+
+.logo-one-details > .grid {
+  grid-template-columns: minmax(52px, 1fr) minmax(0, 2fr);
+  gap: 0.25rem;
+}
+
+.logo-one-details > .grid > * {
+  grid-column: auto;
+  overflow-wrap: anywhere;
+}
+
+@media (max-height: 430px) and (min-width: 520px) {
+  .catalog-logos > div { min-height: 20px; }
+  .catalog-logos a { min-height: 18px; }
+  .catalog-logos img { height: 17px; }
+  .catalog-dog {
+    max-height: 18vh;
+    max-height: 18svh;
+  }
+}
+
+@media (min-width: 700px) {
+  .logo-one-overview {
+    grid-template-columns: minmax(72px, var(--logo-tile)) minmax(0, 420px) minmax(0, 1fr);
+    max-width: 960px;
+  }
+}
