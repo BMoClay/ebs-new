@@ -54,12 +54,12 @@ export default function Root() {
           <h1 className="px-0.5 text-xs"></h1>
         </div>
 {/* 4 - ROLLINGROLL (normal + special edition) */}
-<div className="flex items-center gap-2 border-b-[2px]">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/8`} className="flex items-center gap-2">
     <img src={books[7].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[7].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/9`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[8].year}</h1>
   </Link>
@@ -70,12 +70,12 @@ export default function Root() {
   <h1 className="text-xs"></h1>
 </div>
 {/* 6 - the Toblerones (normal + special edition) */}
-<div className="flex items-center gap-2 border-b-[2px]">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/10`} className="flex items-center gap-2">
     <img src={books[9].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[9].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/11`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[10].year}</h1>
   </Link>
