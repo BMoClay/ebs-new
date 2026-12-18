@@ -93,19 +93,20 @@ export default function Root() {
   
 {/* 7 - 484 (normal + special edition), then Le Livre du The (normal + special edition) */}
 
-<div className="flex items-center border-b-[2px] gap-2">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/5`} className="flex items-center gap-2">
     <img src={books[4].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[4].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/6`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[5].year}</h1>
   </Link>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{" /  "}</span>
   <Link to={`books/12`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[11].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/13`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[12].year}</h1>
   </Link>
@@ -150,22 +151,23 @@ export default function Root() {
 
 {/* 13 */}
 
-  <div className="flex items-center border-b-[2px] gap-2">
+  <div className="flex items-center border-b-[2px]">
   <Link to={`books/2`} className="flex items-center gap-2">
     <img src={books[1].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[1].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/3`} className="flex items-center gap-2">
     {/* Uncomment to add an image later: */}
     {/* <img src={books[2].logo} className="w-10 h-9" /> */}
     <h1 className="text-xs">{books[2].year}</h1>
   </Link>
   {/* air light water cool (normal + special edition) */}
+  <span className="whitespace-pre text-xs" aria-hidden="true">{" /  "}</span>
   <Link to={`books/14`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[13].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/15`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[14].year}</h1>
   </Link>
