@@ -1,5 +1,5 @@
 import { Link, useLoaderData } from "react-router-dom";
-import { getBooks, getInSituImages, getVideos } from "../books.js";
+import { getBooks } from "../books.js";
 import Info from "../components/Info.jsx";
 import NewsContainer from "../components/NewsContainer.jsx";
 
@@ -19,35 +19,25 @@ import logo13 from "/assets/logos/Fiery_Color_019 copy 2.png";
 
 import dodecahedron from "/assets/small poly.png";
 import inSitu1 from "/assets/inSituImages/IMG_9269 copy.jpeg"
-// import logo1 from "/assets/logos/Fiery_Color_001 copy.png";
+import "./catalog.css";
 
 export async function loader() {
-  const books = await getBooks();
-  const inSituImages = await getInSituImages();
-    // const videos = await getVideos ();
-  //   const logos = await getLogos();
-  return { books, inSituImages };
+  return { books: await getBooks() };
 }
 
-const dog = inSitu1
-
 export default function Root() {
-  //   const { logos, books, inSituImages } = useLoaderData();
   const { books } = useLoaderData();
   return (
     <>
-       {/* <div className="absolute pt-3 right-0 px-4">
-          <NewsContainer/>
-      </div> */}
-      <div className=" pt-3 pb-2 px-2.5">
-      <div className="absolute right-2 px-2">
-          <NewsContainer/>
-      </div>
+      <section className="catalog-overview" aria-label="Catalog overview">
+        <div className="catalog-news"><NewsContainer /></div>
+        <img className="catalog-dog" src={inSitu1} alt="Dog" />
+        <nav className="catalog-logos" aria-label="Publisher logos and book editions">
    {/* 1 */}
     <div className="flex items-center border-b-[2px]"> 
 
-       <Link to={`books/1`} className="flex items-center gap-2"> 
-      <img src={books[0].logo} className="w-10 h-9"></img> 
+       <Link to="books/1" className="flex items-center gap-2" aria-label="Logo 1, 2023">
+      <img src={books[0].logo} alt="" className="w-10 h-9" />
       <h1 className="px-0.5 text-xs">{books[0].year}</h1> 
     </Link> 
   </div>
@@ -64,12 +54,12 @@ export default function Root() {
           <h1 className="px-0.5 text-xs"></h1>
         </div>
 {/* 4 - ROLLINGROLL (normal + special edition) */}
-<div className="flex items-center gap-2 border-b-[2px]">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/8`} className="flex items-center gap-2">
     <img src={books[7].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[7].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/9`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[8].year}</h1>
   </Link>
@@ -80,12 +70,12 @@ export default function Root() {
   <h1 className="text-xs"></h1>
 </div>
 {/* 6 - the Toblerones (normal + special edition) */}
-<div className="flex items-center gap-2 border-b-[2px]">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/10`} className="flex items-center gap-2">
     <img src={books[9].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[9].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/11`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[10].year}</h1>
   </Link>
@@ -103,19 +93,20 @@ export default function Root() {
   
 {/* 7 - 484 (normal + special edition), then Le Livre du The (normal + special edition) */}
 
-<div className="flex items-center border-b-[2px] gap-2">
+<div className="flex items-center border-b-[2px]">
   <Link to={`books/5`} className="flex items-center gap-2">
     <img src={books[4].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[4].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/6`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[5].year}</h1>
   </Link>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{" /  "}</span>
   <Link to={`books/12`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[11].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/13`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[12].year}</h1>
   </Link>
@@ -160,39 +151,30 @@ export default function Root() {
 
 {/* 13 */}
 
-  <div className="flex items-center border-b-[2px] gap-2">
+  <div className="flex items-center border-b-[2px]">
   <Link to={`books/2`} className="flex items-center gap-2">
     <img src={books[1].logo} className="w-10 h-9" />
     <h1 className="text-xs">{books[1].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/3`} className="flex items-center gap-2">
     {/* Uncomment to add an image later: */}
     {/* <img src={books[2].logo} className="w-10 h-9" /> */}
     <h1 className="text-xs">{books[2].year}</h1>
   </Link>
   {/* air light water cool (normal + special edition) */}
+  <span className="whitespace-pre text-xs" aria-hidden="true">{" /  "}</span>
   <Link to={`books/14`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[13].year}</h1>
   </Link>
-  <span className="text-xs">/</span>
+  <span className="whitespace-pre text-xs" aria-hidden="true">{"  "}</span>
   <Link to={`books/15`} className="flex items-center gap-2">
     <h1 className="text-xs">{books[14].year}</h1>
   </Link>
 </div>
 
-      </div>
-
-      <hr />
-      {/* <div className="absolute right-0">
-        <News/>
-      </div> */}
-      
-      <div className="flex justify-center">
-        <div className="px-4 py-4 max-w-3xl">
-          <img src={dog}/>
-        </div>
-      </div>
+        </nav>
+      </section>
       <hr />
       <div className="px-3">
         <Info />

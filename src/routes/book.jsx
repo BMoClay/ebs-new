@@ -2,6 +2,7 @@ import { useLoaderData } from "react-router-dom";
 import { getBook } from "../books";
 import ImageSlider from "../components/ImageSlider";
 import { Navbar } from "../components/Navbar";
+import "./catalog.css";
 
 export async function loader({ params }) {
   console.log({ params });
@@ -28,6 +29,9 @@ export default function Book() {
   const { book } = useLoaderData();
   let pictures = book.images;
   let videos = book.video;
+  const logoOverview = book.id === 1;
+  const [firstImage, ...remainingMedia] = logoOverview ? pictures : [];
+  const isVideo = ({ imgFile }) => /\.(mp4|mov|webm|ogg)(\?|$)/i.test(imgFile);
 
   //   console.log(pictures)
   //   let picUrl = "/assets/coverImages/IMG_9389 copy.jpg"
@@ -47,6 +51,10 @@ export default function Book() {
           {/* <iframe src={slides[3].file} autoPlay className="w-full object-cover"/> */}
           {/* <video src={slides[3].file} autoPlay className="w-full object-cover" /> */}
         </div>
+        <div className={logoOverview ? "logo-one-overview" : undefined}>
+        {logoOverview ? (
+          <img className="logo-one-tile logo-one-cover" src={firstImage.imgFile} alt="Dog, first image in the Logo 1 book" />
+        ) : (
         <div className="bg-neutral-100 pt-2 px-4">
           <div style={containerStyles} >
           {pictures && <ImageSlider pictures={pictures} />}
@@ -55,15 +63,16 @@ export default function Book() {
        
 
         </div>
+        )}
         {/* <img src={picUrl} /> */}
-        <div >
+        <div className={logoOverview ? "contents" : undefined}>
           {/* {pictures.map((picture) => (
             <div key={picture.id} className=" ">
               <img src={picture.imgFile} />
             </div>
           ))} */}
-          <div className="m-4 grid grid-cols-1 sm:grid-cols-12 gap-4 text-xs ">
-            <div className="sm:col-span-8 py-1">
+          <div className={logoOverview ? "contents" : "m-4 grid grid-cols-1 sm:grid-cols-12 gap-4 text-xs"}>
+            <div className={logoOverview ? "hidden" : "sm:col-span-8 py-1"}>
               <p >{book.attribution}</p>
              
               <p className="py-2">{book.notes}</p>
@@ -82,7 +91,7 @@ export default function Book() {
   </div>
 )}
             </div>
-            <div className="sm:col-span-4 text-xs px-4 ">
+            <section className={logoOverview ? "logo-one-details text-xs" : "sm:col-span-4 text-xs px-4"} aria-label="Bibliographic information">
               <div className="grid grid-cols-6 sm:col-span-2 items-baseline py-1">
                 <h3 className="sm:col-span-2 ">Logo{" "}</h3>
                 <img src={book.logo} alt={book.artist} className="w-10" />
@@ -138,8 +147,21 @@ export default function Book() {
                 <h3 className="sm:col-span-2 ">Website</h3>
                 <h3 className="sm:col-span-3"><a href={book.websiteUrl}><b>{book.website}</b></a></h3>
               </div>
-            </div>
+            </section>
           </div>
+        </div>
+        {logoOverview && (
+          <div className="logo-one-remaining">
+            <ul className="logo-one-grid" aria-label="Remaining logos">
+              {remainingMedia.filter((item) => !isVideo(item)).map(({ id, imgFile }) => (
+                <li key={id}><img className="logo-one-tile" src={imgFile} alt={`Logo ${id}`} /></li>
+              ))}
+            </ul>
+            {remainingMedia.filter(isVideo).map(({ id, imgFile }) => (
+              <video key={id} className="logo-one-video" src={imgFile} controls playsInline preload="metadata" aria-label="Logo 1 book video" />
+            ))}
+          </div>
+        )}
         </div>
       </div>
     </>
