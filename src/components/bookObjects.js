@@ -13,6 +13,7 @@ import logoA10 from "/assets/logosBookPage/Fiery_Color_018 copy 3.png";
 import logoA11 from "/assets/logosBookPage/Fiery_Color_019 copy 3.png";
 import logoA12 from "/assets/logosBookPage/Fiery_Color_020 copy 3.png";
 import logoA13 from "/assets/logosBookPage/Fiery_Color_008 copy 3.png";
+import logoA14 from "/assets/logosBookPage/Fiery_Color_021 copy 3.png";
 // Fiery_Color_019 copy 3
 
 import coverImage1 from "/assets/coverImages/IMG_9389 copy.jpg";
@@ -110,54 +111,55 @@ export const BOOKS = [
           },
           {
             id: 2,
-            imgFile: logoA2
+            imgFile: logoA13
           },
           {
             id: 3,
-            imgFile: logoA3
+            imgFile: logoA2
           },
           {
             id: 4,
-            imgFile: logoA4
+            imgFile: logoA3
           },
           {
             id: 5,
-            imgFile: logoA5
+            imgFile: logoA4
           },
           {
             id: 6,
-            imgFile: logoA6
+            imgFile: logoA5
           },
           {
             id: 7,
-            imgFile: logoA7
+            imgFile: logoA6
           },
           {
             id: 8,
-            imgFile: logoA8
+            imgFile: logoA7
           },
           {
             id: 9,
-            imgFile: logoA9
+            imgFile: logoA8
           },
           {
             id: 10,
-            imgFile: logoA10
+            imgFile: logoA9
           },
           {
             id: 11,
-            imgFile: logoA11
+            imgFile: logoA10
           },
           {
             id: 12,
-            imgFile: logoA12
+            imgFile: logoA11
           },
           {
             id: 13,
-            imgFile: logoA13
+            imgFile: logoA12
           },
-          {id:14,
-            imgFile: video1
+          {
+            id: 14,
+            imgFile: logoA14
           }
         ],
         available: true,
@@ -207,7 +209,7 @@ export const BOOKS = [
         pages: 44,
         size: "24 x 30 cm",
         binding: "staplebound",
-        price: "CHF 450.- Special edition of four sets at a preferential price of CHF 1600.-. Available sets: no. 9/20-12/20; 13/20-16/20; 17/20-20/20. 20",
+        price: "CHF 450.- Special edition of four sets at a preferential price of CHF 1600.-. Available sets: no. 13/20-16/20; 17/20-20/20. 20",
         edition: "",
         editionAmount: "20 copies",
         attribution:  "Isabelle Cornaro has added an original drawing to each of the 20 issues of the normal edition.",          
